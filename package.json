@@ -30,7 +30,7 @@
     "@fontsource/pattaya": "5.3.0",
     "@fontsource/prompt": "5.3.0",
     "@fontsource/sarabun": "5.3.0",
-    "@fontsource/sriracha": "5.3.0",
+    "@fontsource/sriracha": "5.3.1",
     "fflate": "0.8.3",
     "idb": "8.0.4"
   },
